@@ -25,9 +25,11 @@ env/
 *.tmp
 
 # Local data files — don't commit raw CSV logs from real tests unless
-# they're sanitised example data in the examples/ folder
+# they're sanitised example data in the examples/ folder or deliberately
+# captured in results/
 *.csv
 !examples/*.csv
+!results/**/*.csv
 
 # Office temp files
 ~$*.docx

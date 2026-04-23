@@ -1,0 +1,55 @@
+======================================================================
+  Round-Trip Efficiency Report
+  Fox ESS H3 Smart + EQ4800
+======================================================================
+
+--- Discharge (AWTH000.CSV) ---
+  Samples:        8,799
+  Start:          2026-04-23 11:22:00
+  End:            2026-04-23 13:48:38
+  Duration:       146.6 min (2.44 h)
+  Avg P (active): 6,660 W
+  Avg PF:         -0.991
+  V1/V2/V3 avg:   231.0 / 230.2 / 225.1 V
+  I1/I2/I3 avg:   8.27 / 11.94 / 8.89 A
+  Phase imbal.:   40.0%  (HIGH — check load balance)
+
+  Energy by P integration:   +16.183 kWh
+  Energy by Wh(+) delta:     +16.200 kWh
+  Energy by Wh(-) delta:     +0.000 kWh
+
+--- Charge (AWTH001.CSV) ---
+  Samples:        7,363
+  Start:          2026-04-23 13:48:44
+  End:            2026-04-23 15:51:26
+  Duration:       122.7 min (2.04 h)
+  Avg P (active): 9,133 W
+  Avg PF:         -0.965
+  V1/V2/V3 avg:   239.1 / 239.4 / 240.3 V
+  I1/I2/I3 avg:   13.01 / 13.02 / 12.89 A
+  Phase imbal.:   1.3%  (OK)
+
+  Energy by P integration:   +17.904 kWh
+  Energy by Wh(+) delta:     +17.900 kWh
+  Energy by Wh(-) delta:     +0.000 kWh
+
+======================================================================
+  AC-to-AC Round-Trip Efficiency
+======================================================================
+
+  Method 1: trapezoidal P integration
+    E_out:  16.183 kWh
+    E_in:   17.904 kWh
+    eta_RT: 90.39 %
+
+  Method 2: CW121 internal Wh counter
+    E_out:  16.200 kWh
+    E_in:   17.900 kWh
+    eta_RT: 90.50 %
+
+  Method 1 vs 2 disagreement: 0.12 percentage points
+  Both methods agree closely — result is robust
+
+  Inferred DC-DC battery efficiency
+  (assuming 97.2% per inverter pass):
+    eta_battery = 95.7%
